@@ -1,0 +1,6 @@
+com/example/transforms/InsertUuid.class
+com/example/transforms/InsertUuid$Value.class
+com/example/transforms/AgeFilter.class
+com/example/transforms/AgeFilter$Key.class
+com/example/transforms/InsertUuid$Key.class
+com/example/transforms/AgeFilter$Value.class
